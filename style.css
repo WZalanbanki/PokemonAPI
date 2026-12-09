@@ -7,7 +7,7 @@ footer a, .landing-page{
 }
 .landing-page{
     padding: 75px 50px 200px 50px;
-    background-image: url(../images/photo-1509023464722-18d996393ca8.avif);
+    background-image: url(../images/images.jpg);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -99,4 +99,33 @@ p{
 }
 footer .d-flex{
     gap: 200px;
+}
+.csapat div{
+    height: 250px;
+    width: 200px;
+}
+.tarolo{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #000;
+    background-color: azure;
+}
+.tarolo img{
+    height: max-content;
+    width: max-content;
+    margin: 0 auto;
+}
+.tarolo p{
+    font-size: 40px;
+    text-align: center;
+}
+.kartyaGomb, .tarolo{
+    border-radius: 10%;
+}
+.kartyaGomb{
+    background-color: transparent;
+    background-size: contain;
+    margin: 30px;
+    padding: 0;
+   border: none;
 }
