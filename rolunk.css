@@ -1,0 +1,35 @@
+body{
+    background-color: #c2e0ca;
+}
+main section{
+    padding: 30px 0;
+    margin: 20px 0;
+}
+p{
+    font-size: 22px;
+}
+.rolunk-fejlec{
+    padding: 60px 50px;
+    background-color: #2d6a4f;
+    color: #fff;
+}
+.rolunk-csapat{
+    background-color: #fff;
+    padding: 50px 20px;
+}
+.rolunk-tag{
+    text-align: center;
+    padding: 20px;
+}
+.bal-tag{
+    border-right: 1px solid #555;
+}
+.rolunk-tag img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.rolunk-tag h2{
+    font-size: 26px;
+}
