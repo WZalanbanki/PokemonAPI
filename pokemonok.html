@@ -6,24 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <title>Pokemon</title>
+    <title>Pokémonok</title>
 </head>
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <nav class="navbar navbar-expand-lg menuSav">
             <div class="container-fluid">
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Menü">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav">
                         <li class="nav-item">
-                            <a class="nav-link" aria-current="page" href="pokomonok.html">Pokemonok</a>
+                            <a class="nav-link active" aria-current="page" href="pokemonok.html">Pokémonok</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="index.html">Pokemon Főoldal</a>
+                            <a class="nav-link" href="index.html">Főoldal</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="rolunk.html">Rólunk</a>
@@ -35,72 +35,97 @@
     </header>
 
     <main>
-        <section>
+        <section class="sav">
             <div class="container">
-                <div class="d-flex justify-content-evenly flex-wrap pokemonKartyak">
-                    
+                <div class="oldalCim">
+                    <h1>Pokémonok</h1>
+                    <p>Kattints egy kártyára a részletekért</p>
                 </div>
+                <div class="d-flex justify-content-center flex-wrap gap-3 pokemonKartyak"></div>
             </div>
         </section>
 
-        <section class="pb-0 mb-0">
-            <div class="container-fluid bg-secondary d-flex p-5 csapat justify-content-between">
-                    <div class="kartya1 border">
-
-                    </div>
-                    <div class="kartya2 border"></div>
-                    <div class="kartya3 border"></div>
-                    <div class="kartya4 border"></div>
-                    <div class="kartya5 border"></div>
-                    <div class="kartya6 border"></div>
+        <section class="csapatSav">
+            <div class="container">
+                <h2 class="csapatCim">A csapatod <span id="csapatSzam">0 / 6</span></h2>
+                <div class="d-flex csapat">
+                    <div class="csapatHely"><div class="uresHely">1</div></div>
+                    <div class="csapatHely"><div class="uresHely">2</div></div>
+                    <div class="csapatHely"><div class="uresHely">3</div></div>
+                    <div class="csapatHely"><div class="uresHely">4</div></div>
+                    <div class="csapatHely"><div class="uresHely">5</div></div>
+                    <div class="csapatHely"><div class="uresHely">6</div></div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-dark text-white p-5 pb-1">
+    <footer>
         <div class="container">
-            <div class="d-flex justify-content-center text-start">
+            <div class="d-flex justify-content-center text-start linkek">
                 <div>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
+                    <h4>Oldalak</h4>
+                    <p><a href="pokemonok.html">Pokémonok</a></p>
+                    <p><a href="index.html">Főoldal</a></p>
+                    <p><a href="rolunk.html">Rólunk</a></p>
                 </div>
                 <div>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
+                    <h4>Források</h4>
+                    <p><a href="https://pokeapi.co">PokéAPI</a></p>
+                    <p><a href="https://bulbapedia.bulbagarden.net">Bulbapedia</a></p>
+                    <p><a href="https://www.pokemon.com">Pokemon.com</a></p>
                 </div>
             </div>
-            <p class="text-center mt-5 ">Minden jog fenntartva!</p>
+            <p class="jogok text-center">Minden jog fenntartva</p>
         </div>
     </footer>
- 
+
+    <div class="modal fade" id="PokeModal" tabindex="-1" aria-labelledby="modalNev" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content modalDoboz">
+
+                <div class="modal-header modalFejlec">
+                    <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal" aria-label="Bezárás"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="row g-4">
+
+                        <div class="col-md-5">
+                            <img id="modalKep" src="" alt="">
+                        </div>
+
+                        <div class="col-md-7">
+                            <p id="modalSzam"></p>
+                            <h2 id="modalNev"></h2>
+                            <p id="modalLeiras"></p>
+
+                            <div class="infoSor">
+                                <div class="infoDoboz">
+                                    <span class="cimke">Gyengeség</span>
+                                    <span class="ertek" id="modalGyengeseg"></span>
+                                </div>
+                                <div class="infoDoboz">
+                                    <span class="cimke">Típus</span>
+                                    <span class="ertek" id="modalTipus"></span>
+                                </div>
+                            </div>
+
+                            <div class="modalGombok">
+                                <button type="button" id="harcGomb" class="gomb gombSotet harcGomb">Harcolj vele</button>
+                                <button type="button" id="csapatGomb" class="gomb gombFo csapatGomb">Csapatba</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/pokemon.js"></script>
-
-<button type="button" class="btn btn-primary ModalGomb" data-bs-toggle="modal" data-bs-target="">
-  Launch demo modal
-</button>
-
-   <div class="modal fade" id="PokeModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h1 class="modal-title fs-5" id="exampleModalLabel"></h1>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-success">Hozzaad</button>
-      </div>
-    </div>
-  </div>
-</div>
-
 </body>
 
 </html>
