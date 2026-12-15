@@ -1,106 +1,126 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/franchise.css">
-    <title>Document</title>
+    <link rel="stylesheet" href="css/mobil.css">
+    <title>Pokémon franchise</title>
 </head>
+
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <nav class="navbar navbar-expand-lg menuSav">
             <div class="container-fluid">
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Menü">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav">
                         <li class="nav-item">
-                            <a class="nav-link" href="pokemonok.html">Pokemonok</a>
+                            <a class="nav-link" href="csapat.html">Csapat</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" aria-current="page" href="index.html">Pokemon Főoldal</a>
+                            <a class="nav-link" href="pokemonok.html">Pokémonok</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Főoldal</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="rolunk.html">Rólunk</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="franchise.html">Franchise</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="harc.html">Harc</a>
                         </li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
+
     <main>
-        <section>
+        <section class="franchiseCim">
             <div class="container">
-                <h1 class="text-center">Pokemon franchise</h1>
+                <h1>A Pokémon franchise</h1>
             </div>
         </section>
-        <section>
+
+        <section class="sav">
             <div class="container">
-                <div class="row">
-                    <div class="col-lg-3">
-                        <p class="img"><img src="img/SatoshiTajiri.jpg" alt=""></p>
+                <div class="row align-items-center">
+                    <div class="col-lg-5 text-center">
+                        <img src="img/SatoshiTajiri.jpg" class="tajiriKep" alt="Satoshi Tajiri">
                     </div>
-                    <div class="col-lg-9">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, quibusdam suscipit quas a nisi repellendus soluta. Iure ut reiciendis, iusto culpa molestias voluptatum sapiente incidunt magni libero officia architecto modi nam rem corrupti amet obcaecati, quos eum minus. Eveniet accusamus saepe consequuntur nobis fugit officia asperiores magnam ut architecto soluta vel, nisi esse praesentium odit quia! Quas corporis impedit, optio tempore ipsum labore natus accusamus voluptate corrupti rerum dignissimos nostrum blanditiis maiores voluptatem possimus quisquam, ut animi earum. Sint cum id numquam aliquam ratione quod voluptatem ullam illum veritatis enim. Blanditiis itaque eos fugit rerum quisquam maiores laudantium delectus voluptatum.</p>
+                    <div class="col-lg-7 franchiseSzoveg">
+                        <h2 class="szekcioCim">Satoshi Tajiri élete</h2>
+                        <p>1965. augusztus 28-án született Tokióban, és a főváros szélén, Macsidában nőtt fel. Gyerekként szenvedélyesen gyűjtötte a bogarakat, ezért a társai „Dr. Bogárnak” hívták. Rovarkutató szeretett volna lenni, de a város terjeszkedésével a rétek lassan eltűntek.</p>
+                        <p>Kamaszként a játéktermek világa ragadta magával. Elektronikát és informatikát tanult, közben pedig kézzel írt játékújságot készített Game Freak címmel. Ehhez csatlakozott rajzolóként Ken Sugimori, akivel 1989-ben játékfejlesztő céget alapítottak az újság nevén.</p>
                     </div>
                 </div>
             </div>
         </section>
-        <section>
+
+        <section class="sav">
             <div class="container">
-                <div class="row">
-                    <div class="col-lg-9">
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, quibusdam suscipit quas a nisi repellendus soluta. Iure ut reiciendis, iusto culpa molestias voluptatum sapiente incidunt magni libero officia architecto modi nam rem corrupti amet obcaecati, quos eum minus. Eveniet accusamus saepe consequuntur nobis fugit officia asperiores magnam ut architecto soluta vel, nisi esse praesentium odit quia! Quas corporis impedit, optio tempore ipsum labore natus accusamus voluptate corrupti rerum dignissimos nostrum blanditiis maiores voluptatem possimus quisquam, ut animi earum. Sint cum id numquam aliquam ratione quod voluptatem ullam illum veritatis enim. Blanditiis itaque eos fugit rerum quisquam maiores laudantium delectus voluptatum.</p>
+                <div class="row align-items-center">
+                    <div class="col-lg-7 franchiseSzoveg">
+                        <h2 class="szekcioCim">Így kezdődött a fejlesztés</h2>
+                        <p>Az ötlet 1990-ben született, amikor Tajiri kábellel összekötött Game Boyokat látott. Elképzelte, ahogy a bogarak átmásznak egyik gépből a másikba, és olyan játékot akart, amelyben a gyűjtés és a csere a lényeg. A Nintendo eleinte nehezen értette az elképzelést, de végül esélyt adott neki.</p>
+                        <p>A munka hat évig tartott, és majdnem csődbe vitte a Game Freaket. Öten felmondtak, Tajiri pedig nem vett fel fizetést. A Creatures befektetésével végül elkészült a játék, és 1996-ban Japánban megjelent a Pokémon Red és Green.</p>
                     </div>
-                    <div class="col-lg-3">
-                        <p class="img"><img src="img/SatoshiTajiri.jpg" alt=""></p>
+                    <div class="col-lg-5 text-center">
+                        <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png" class="fejlesztesKep" alt="Caterpie, egy bogár típusú Pokémon">
                     </div>
                 </div>
             </div>
         </section>
-        <section class="imgs">
-            <div class="container text-center">
-                <h2>Lorem ipsum dolor sit amet.</h2>
-                <p>Lorem, ipsum dolor.</p>
-                <div class="card-fan">
-                    <div class="card">
-                        <img src="img/SatoshiTajiri.jpg" class="card-img-top" alt="...">
-                        <div></div>
+
+        <section class="sav elsoJatekok">
+            <div class="container">
+                <h2 class="text-center">Az első játékok arcai</h2>
+                <p class="text-center">Charizard a Red, Venusaur a Green, Blastoise a Blue borítóján szerepelt</p>
+                <div class="hero-fan">
+                    <div class="kartya kartya1">
+                        <p class="franchiseNev">Pokémon Ruby</p>
                     </div>
-                    <div class="card">
-                        <img src="img/SatoshiTajiri.jpg" class="card-img-top" alt="...">
-                        <div></div>
+                    <div class="kartya kartya2">
+                        <p class="franchiseNev">Pokémon TCG</p>
                     </div>
-                    <div class="card">
-                        <img src="img/SatoshiTajiri.jpg" class="card-img-top" alt="...">
-                        <div></div>
+                    <div class="kartya kartya3">
+                        <p class="franchiseNev">Pokémon Go</p>
                     </div>
                 </div>
             </div>
         </section>
     </main>
-    <footer class="bg-dark text-white p-5 pb-1">
+
+    <footer>
         <div class="container">
-            <div class="d-flex justify-content-center test-start">
+            <div class="d-flex justify-content-center text-start linkek">
                 <div>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
+                    <h4>Oldalak</h4>
+                    <p><a href="pokemonok.html">Pokémonok</a></p>
+                    <p><a href="index.html">Főoldal</a></p>
+                    <p><a href="rolunk.html">Rólunk</a></p>
                 </div>
                 <div>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
-                    <p><a href="">Lorem, ipsum dolor.</a></p>
+                    <h4>Források</h4>
+                    <p><a href="https://pokeapi.co">PokéAPI</a></p>
+                    <p><a href="https://bulbapedia.bulbagarden.net">Bulbapedia</a></p>
+                    <p><a href="https://www.pokemon.com">Pokemon.com</a></p>
                 </div>
             </div>
-            <p class="text-center mt-5 ">Minden jog fenntartva!</p>
+            <p class="jogok text-center">Minden jog fenntartva</p>
         </div>
     </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
