@@ -5,36 +5,86 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/rolunk.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobil.css">
     <title>Rólunk</title>
 </head>
 
 <body>
+    <header>
+        <nav class="navbar navbar-expand-lg menuSav">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Menü">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="csapat.html">Csapat</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pokemonok.html">Pokémonok</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Főoldal</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="rolunk.html">Rólunk</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="franchise.html">Franchise</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="harc.html">Harc</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
     <main>
         <section>
             <div class="container rolunk-fejlec">
                 <h1>Rólunk</h1>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <p>Mi egy lelkes, fiatal csapat vagyunk, akiket közös érdeklődés és a digitális világ iránti kíváncsiság köt össze.</p>
+                <p>Weboldalunkat azért hoztuk létre, hogy bemutassuk az érdeklődési körünket, és közben fejlesszük programozási és webfejlesztési tudásunkat.</p>
             </div>
         </section>
 
-        <section>
-            <div class="container rolunk-csapat">
-                <div class="row">
+        <section class="sav">
+            <div class="container rolunk-csapat p-0 mb-5">
+                <div class="row rolunk">
                     <div class="col-md-6 rolunk-tag bal-tag">
-                        <img src="" alt="">
-                        <h2>Lorem Ipsum</h2>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
-                    </div>
+                        <img src="img/va.jpg" alt="Vincze Ádám">
+                        <h2>Vincze Ádám</h2>                    </div>
                     <div class="col-md-6 rolunk-tag">
-                        <img src="" alt="">
-                        <h2>Lorem Ipsum</h2>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
+                        <img src="img/wz.png" alt="Wicha Zalán">
+                        <h2>Wicha Zalán</h2>
                     </div>
                 </div>
             </div>
         </section>
     </main>
+    <footer>
+        <div class="container">
+            <div class="d-flex justify-content-center text-start linkek">
+                <div>
+                    <h4>Oldalak</h4>
+                    <p><a href="pokemonok.html">Pokémonok</a></p>
+                    <p><a href="index.html">Főoldal</a></p>
+                    <p><a href="rolunk.html">Rólunk</a></p>
+                </div>
+                <div>
+                    <h4>Források</h4>
+                    <p><a href="https://pokeapi.co">PokéAPI</a></p>
+                    <p><a href="https://bulbapedia.bulbagarden.net">Bulbapedia</a></p>
+                    <p><a href="https://www.pokemon.com">Pokemon.com</a></p>
+                </div>
+            </div>
+            <p class="jogok text-center">Minden jog fenntartva</p>
+        </div>
+    </footer>
 
     <script src="js/bootstrap.bundle.min.js"></script>
 </body>
