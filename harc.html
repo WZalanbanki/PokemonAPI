@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/harc.css">
+    <link rel="stylesheet" href="css/mobil.css">
+    <title>Harc</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg menuSav">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Menü">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="csapat.html">Csapat</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pokemonok.html">Pokémonok</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Főoldal</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="rolunk.html">Rólunk</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="franchise.html">Franchise</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="harc.html">Harc</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="harcArena">
+            <div class="container">
+                <div class="oldalCim">
+                    <h1>Harc</h1>
+                    <p>Kattints arra a kártyára, amelyik szerinted nyerni fog</p>
+                </div>
+
+                <div class="harcKartyak">
+                    <canvas class="MyCanvas"></canvas>
+
+                    <div class="harcHely harcBal">
+                        <p class="harcCimke">Te</p>
+                        <div class="jatekosKartya"></div>
+                    </div>
+
+                    <div class="harcHely harcJobb">
+                        <p class="harcCimke">Ellenfél</p>
+                        <div class="ellenfelKartya"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sav">
+            <div class="container">
+                <h2 class="szekcioCim">Összehasonlítás</h2>
+
+                <div class="osszehas">
+                    <div class="osszOldal osszBal"></div>
+                    <div class="osszKozep"></div>
+                    <div class="osszOldal osszJobb"></div>
+                </div>
+
+                <div class="fogadas">
+                    <p class="fogadasSzoveg">Még nem tippeltél</p>
+                    <button type="button" class="gomb gombFo fogadasGomb">Fogadás</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="harcNyertes d-none">
+            <div class="container text-center">
+                <h2 class="szekcioCim">A szimuláció nyertese</h2>
+                <div class="nyertesKartya d-flex justify-content-center"></div>
+                <button type="button" class="gomb gombSotet ujHarcGomb">Új harc</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="d-flex justify-content-center text-start linkek">
+                <div>
+                    <h4>Oldalak</h4>
+                    <p><a href="pokemonok.html">Pokémonok</a></p>
+                    <p><a href="index.html">Főoldal</a></p>
+                    <p><a href="rolunk.html">Rólunk</a></p>
+                </div>
+                <div>
+                    <h4>Források</h4>
+                    <p><a href="https://pokeapi.co">PokéAPI</a></p>
+                    <p><a href="https://bulbapedia.bulbagarden.net">Bulbapedia</a></p>
+                    <p><a href="https://www.pokemon.com">Pokemon.com</a></p>
+                </div>
+            </div>
+            <p class="jogok text-center">Minden jog fenntartva</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/harc.js"></script>
+</body>
+
+</html>
