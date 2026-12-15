@@ -1,0 +1,651 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap");
+
+:root{
+    --alap: #151A25;           
+    --oldal: #1F2635;         
+    --sav: #283245;           
+    --emelt: #333F55;          
+    --vonal: #44506A;          
+    --szoveg: #EDE8DC;        
+    --szoveg2: #C2BDB0;        
+    --halk: #A9A59A;         
+    --akcent: #4FC1B0;        
+    --akcent-hover: #6FD3C4;
+    --sarga: #EFC53A;        
+    --kartya-papir: #FBF5DF;  
+    --kartya-szoveg: #1B2030;
+    --kartya-szoveg2: #454A5E;
+    --hp: #B3261E;          
+}
+
+body{
+    background-color: var(--oldal);
+    color: var(--szoveg);
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+h1, h2, h3, h4{
+    font-weight: 600;
+    line-height: 1.15;
+}
+a{
+    color: var(--akcent);
+}
+a:focus, button:focus{
+    outline: 2px solid var(--akcent);
+    outline-offset: 3px;
+}
+main section{
+    margin-bottom: 12px;
+}
+.sav{
+    padding: 48px 0;
+    background-color: var(--sav);
+}
+.szekcioCim{
+    margin-bottom: 24px;
+    font-size: 32px;
+}
+
+.gomb{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 0 24px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.gombFo{
+    background-color: var(--akcent);
+    color: var(--alap);
+}
+.gombFo:hover{
+    background-color: var(--akcent-hover);
+    color: var(--alap);
+}
+.gombSotet{
+    background-color: var(--alap);
+    color: var(--szoveg);
+}
+.gombSotet:hover{
+    background-color: var(--emelt);
+    color: var(--szoveg);
+}
+
+.menuSav{
+    padding: 8px 0;
+    background-color: var(--alap);
+}
+.menuSav .nav-link{
+    margin: 0 4px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--szoveg2);
+}
+.menuSav .nav-link:hover, .menuSav .nav-link.active{
+    background-color: var(--emelt);
+    color: var(--szoveg);
+}
+.menuSav .navbar-toggler{
+    border-color: var(--vonal);
+}
+.menuSav .navbar-toggler-icon{
+    filter: invert(1);
+}
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-collapse {
+        justify-content: center;
+    }
+}
+
+footer{
+    padding: 48px 0 24px;
+    background-color: var(--alap);
+    color: var(--szoveg2);
+}
+footer .linkek{
+    gap: 96px;
+}
+footer h4{
+    margin-bottom: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--halk);
+}
+footer .linkek p{
+    margin-bottom: 8px;
+}
+footer a{
+    color: var(--szoveg);
+    text-decoration: none;
+}
+footer a:hover{
+    color: var(--akcent);
+}
+footer .jogok{
+    margin: 48px 0 0;
+    font-size: 14px;
+    color: var(--halk);
+}
+
+.kartya{
+    display: flex;
+    width: 220px;
+    height: 308px;
+    padding: 8px;
+    background-color: var(--sarga);
+    border-radius: 12px;
+    color: var(--kartya-szoveg);
+    text-align: left;
+}
+.kartyaBelso{
+    flex: 1;
+    padding: 8px;
+    background-color: var(--kartya-papir);
+    border-radius: 4px;
+}
+.kartyaFej{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 24px;
+}
+.kartyaNev{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+.franchiseNev{
+    color: #fff !important;
+}
+.kartyaHp{
+    font-family: "DM Mono", monospace;
+    font-size: 14px;
+    color: var(--hp);
+}
+.kartyaKep{
+    height: 220px;
+    margin: 8px 0;
+    border: 2px solid var(--sarga);
+    border-radius: 4px;
+}
+.kartyaKep img{
+    width: 100%;
+    height: 100%;
+    padding: 4px;
+    object-fit: contain;
+}
+.kartyaAlj{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 16px;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+.tipusPont{
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    border: 1px solid var(--kartya-szoveg);
+    border-radius: 50%;
+}
+.kartyaSzam{
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+    color: var(--kartya-szoveg2);
+}
+
+.hero{
+    padding: 64px 0;
+    background-color: var(--alap);
+}
+.hero h1{
+    margin-bottom: 16px;
+    font-size: 56px;
+}
+.hero p{
+    max-width: 36rem;
+    margin-bottom: 32px;
+    font-size: 20px;
+    color: var(--szoveg2);
+}
+@media (max-width: 767px) {
+    .hero h1{
+        font-size: 36px;
+    }
+}
+.statSor{
+    display: flex;
+    gap: 32px;
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--vonal);
+}
+.statSzam{
+    display: block;
+    font-family: "DM Mono", monospace;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1;
+}
+.statCimke{
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--szoveg2);
+}
+.hero-fan{
+    position: relative;
+    height: 360px;
+}
+.hero-fan .kartya{
+    position: absolute;
+    left: 50%;
+}
+.hero-fan .kartyaBelso{
+    background-color: transparent;
+}
+.hero-fan .kartya1{
+    top: 0;
+    transform: translateX(-50%);
+    z-index: 3;
+    background-image: url(../img/pokemonRuby.jpg);
+    background-size: cover;
+    border: 10px solid var(--sarga);
+}
+.hero-fan .kartya2{
+    top: 32px;
+    transform: translateX(-105%) rotate(-12deg);
+    z-index: 1;
+    background-image: url(../img/pokemonTcg.jpg);
+    background-size: cover;
+    border: 10px solid var(--sarga);
+}
+.hero-fan .kartya3{
+    top: 32px;
+    transform: translateX(5%) rotate(12deg);
+    z-index: 2;
+    background-image: url(../img/pokemonGo.webp);
+    background-size: cover;
+    border: 10px solid var(--sarga);
+}
+@media (max-width: 575px) {
+    .hero-fan .kartya2, .hero-fan .kartya3{
+        display: none;
+    }
+}
+
+.carousel{
+    background-color: var(--emelt);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.pokemonGoSlider{
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.sliderOszlop{
+    flex: 1;
+    min-width: 320px;
+    max-width: 550px;
+}
+.sliderOszlop img{
+    height: 240px;
+    padding: 16px;
+    object-fit: contain;
+}
+.felirat{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-top: 1px solid var(--vonal);
+}
+.felirat .kartyaNev{
+    font-size: 18px;
+}
+.felirat .kartyaSzam{
+    color: var(--halk);
+}
+
+.fictionSlideShow{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.fictionSlide{
+    height: 400px;
+    color: var(--kartya-szoveg);
+}
+.fictionSlide img{
+    position: absolute;
+    right: 32px;
+    bottom: 0;
+    height: 100%;
+    max-width: 55%;
+    padding: 16px 0;
+    object-fit: contain;
+}
+.fictionText{
+    position: relative;
+    max-width: 45%;
+    padding: 32px 32px 32px 72px;
+}
+.fictionText h3{
+    margin-bottom: 12px;
+    font-size: 32px;
+}
+.fictionText p{
+    margin-bottom: 4px;
+    color: var(--kartya-szoveg2);
+}
+.fictionSlideShow .carousel-control-prev, .fictionSlideShow .carousel-control-next{
+    width: 56px;
+    filter: invert(1);
+}
+
+.canvasSzekcio{
+    background-color: var(--sav);
+}
+.canvaska{
+    position: relative;
+}
+.MyCanvas{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+.canvas-content{
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    padding: 64px 48px;
+}
+.canvaska img{
+    width: 288px;
+    height: 240px;
+    padding: 16px;
+    object-fit: contain;
+    background-color: var(--emelt);
+    border: 1px solid var(--vonal);
+    border-radius: 50%;
+}
+.canvasSzoveg{
+    margin: 0 32px;
+}
+.canvasSzoveg h3{
+    margin-bottom: 4px;
+    font-size: 24px;
+}
+.canvasSzoveg p{
+    margin: 0;
+    color: var(--szoveg2);
+    text-transform: capitalize;
+}
+
+.oldalCim{
+    margin-bottom: 32px;
+}
+.oldalCim h1{
+    margin-bottom: 8px;
+    font-size: 36px;
+}
+.oldalCim p{
+    margin: 0;
+    color: var(--szoveg2);
+}
+.kartyaGomb{
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+.kartyaGomb:hover{
+    transform: translateY(-4px);
+}
+
+.csapatSav{
+    padding: 48px 0 64px;
+    background-color: var(--alap);
+}
+.csapatCim{
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 24px;
+}
+.csapatCim span{
+    font-family: "DM Mono", monospace;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--halk);
+}
+.csapat{
+    justify-content: center;
+    gap: 16px;
+}
+.csapatHely{
+    width: 220px;
+    height: 308px;
+}
+.uresHely{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    border: 1px dashed var(--vonal);
+    border-radius: 12px;
+    font-family: "DM Mono", monospace;
+    font-size: 24px;
+    color: var(--halk);
+}
+.modalDoboz{
+    background-color: var(--sav);
+    border: 0;
+    border-radius: 16px;
+    color: var(--szoveg);
+    overflow: hidden;
+}
+.modalFejlec{
+    min-height: 48px;
+    background-color: var(--alap);
+    border: 0;
+}
+.modalDoboz .modal-body{
+    padding: 24px;
+}
+.modalKep, #modalKep{
+    width: 100%;
+    height: 300px;
+    padding: 16px;
+    object-fit: contain;
+    border: 3px solid var(--sarga);
+    border-radius: 8px;
+}
+.modalSzam, #modalSzam{
+    margin: 0;
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+    color: var(--halk);
+}
+.modalNev, #modalNev{
+    margin: 4px 0 12px;
+    padding-bottom: 12px;
+    font-size: 32px;
+    text-transform: capitalize;
+    border-bottom: 1px solid var(--vonal);
+}
+.modalLeiras, #modalLeiras{
+    min-height: 88px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    color: var(--szoveg2);
+}
+.infoSor{
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+.infoDoboz{
+    flex: 1;
+    padding: 8px 12px;
+    background-color: var(--emelt);
+    border-radius: 8px;
+}
+.infoDoboz span{
+    display: block;
+}
+.infoDoboz .cimke{
+    font-size: 12px;
+    color: var(--szoveg2);
+}
+.infoDoboz .ertek{
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.modalGombok{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.harcGomb{
+    align-self: center;
+    min-width: 160px;
+}
+.csapatGomb{
+    width: 100%;
+}
+.csapatLinkDoboz{
+    display: block;
+    clear: both;
+    margin-top: 24px;
+    text-align: center;
+}
+.csapatMegtekintes{
+    text-align: center;
+}
+
+.franchiseCim{
+    padding: 48px 0;
+    background-color: var(--alap);
+    text-align: center;
+}
+.franchiseCim h1{
+    margin: 0;
+    font-size: 48px;
+}
+
+.franchiseSzoveg p{
+    max-width: 40rem;
+    margin-bottom: 16px;
+    font-size: 18px;
+    color: var(--szoveg2);
+}
+.franchiseSzoveg p:last-child{
+    margin-bottom: 0;
+}
+
+.tajiriKep{
+    width: 400px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 1px solid var(--vonal);
+    border-radius: 25px;
+}
+.fejlesztesKep{
+    width: 340px;
+    max-width: 100%;
+    height: 280px;
+    padding: 16px;
+    object-fit: contain;
+    background-color: var(--emelt);
+    border: 1px solid var(--vonal);
+    border-radius: 12px;
+}
+
+main .elsoJatekok{
+    margin-bottom: 48px;
+    overflow: hidden;
+}
+.elsoJatekok h2{
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+.elsoJatekok p.text-center{
+    margin-bottom: 40px;
+    color: var(--szoveg2);
+}
+
+@media (max-width: 767px) {
+    .franchiseCim h1{
+        font-size: 36px;
+    }
+}
+
+.rolunkOldal{
+    background-color: #c2e0ca;
+    color: #212529;
+    font-family: var(--bs-body-font-family);
+}
+.rolunkOldal h1, .rolunkOldal h2{
+    font-weight: 500;
+    line-height: 1.2;
+}
+.rolunkOldal main section{
+    padding: 30px 0;
+    margin: 20px 0;
+}
+.rolunkOldal p{
+    font-size: 22px;
+}
+.rolunk-fejlec{
+    padding: 60px 50px;
+    background-color: var(--alap);
+    color: #fff;
+}
+.rolunk{
+    background-color: var(--sav);
+}
+.rolunk-csapat{
+    background-color: #fff;
+    padding: 50px 20px;
+}
+.rolunk-tag{
+    text-align: center;
+    padding: 20px;
+}
+.bal-tag{
+    border-right: 1px solid #555;
+}
+.rolunk-tag img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.rolunk-tag h2{
+    font-size: 26px;
+}
