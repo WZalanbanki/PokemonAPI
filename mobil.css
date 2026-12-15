@@ -502,6 +502,13 @@
         width: 148px;
         height: 207px;
     }
+      .osszNev {
+        font-size: 18px;
+    }
+
+    .osszehas {
+        gap: 12px;
+    }
 
     .csapatHely .kartya {
         transform: scale(0.67);
