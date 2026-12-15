@@ -1,0 +1,553 @@
+.pokemonGoSlider {
+    justify-content: center !important;
+}
+
+@media (max-width: 767.98px) {
+    .pokemonGoSlider .sliderOszlop:nth-child(2) {
+        display: none;
+    }
+
+    .sav {
+        padding: 32px 0;
+    }
+
+    .szekcioCim {
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+
+    .oldalCim {
+        margin-bottom: 20px;
+    }
+
+    .oldalCim h1 {
+        font-size: 28px;
+    }
+
+    .oldalCim p {
+        font-size: 15px;
+    }
+
+    footer {
+        padding: 32px 0 16px;
+    }
+
+    footer .linkek {
+        gap: 32px;
+    }
+
+    .hero {
+        padding: 32px 0 40px;
+        overflow: hidden;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .statSor {
+        gap: 18px;
+        margin-top: 28px;
+        padding-top: 16px;
+        flex-wrap: wrap;
+    }
+
+    .statSzam {
+        font-size: 24px;
+    }
+
+    .statCimke {
+        font-size: 12px;
+        margin-top: 4px;
+    }
+
+    .hero-fan {
+        height: 260px;
+        transform: scale(0.74);
+        transform-origin: top center;
+    }
+
+    .pokemonGoSlider {
+        gap: 16px;
+    }
+
+    .sliderOszlop {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .sliderOszlop img {
+        height: 170px;
+    }
+
+    .felirat {
+        padding: 10px 12px;
+    }
+
+    .felirat .kartyaNev {
+        font-size: 16px;
+    }
+
+    .felirat .kartyaSzam {
+        font-size: 12px;
+    }
+
+    .fictionSlide {
+        height: 300px;
+    }
+
+    .fictionText {
+        max-width: 58%;
+        padding: 16px 8px 16px 20px;
+    }
+
+    .fictionText h3 {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    .fictionText p {
+        font-size: 13px;
+    }
+
+    .fictionSlide img {
+        right: 8px;
+        max-width: 46%;
+        padding: 8px 0;
+    }
+
+    .fictionSlideShow .carousel-control-prev,
+    .fictionSlideShow .carousel-control-next {
+        width: 40px;
+    }
+
+    .canvas-content {
+        gap: 28px;
+        padding: 32px 16px;
+    }
+
+    .canvaska img {
+        width: 150px;
+        height: 128px;
+        padding: 8px;
+    }
+
+    .canvasSzoveg {
+        margin: 0 12px;
+    }
+
+    .canvasSzoveg h3 {
+        font-size: 20px;
+    }
+
+    .canvasSzoveg p {
+        font-size: 14px;
+    }
+
+    .pokemonKartyak {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .csapatSav {
+        padding: 32px 0 40px;
+    }
+
+    .csapatCim {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+
+    .csapat {
+        display: grid !important;
+        grid-template-columns: repeat(2, 160px);
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .csapatHely {
+        width: 160px;
+        height: 224px;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .csapatHely .kartya {
+        transform: scale(0.72);
+        transform-origin: top left;
+    }
+
+    .uresHely {
+        font-size: 18px;
+    }
+
+    .csapatLinkDoboz {
+        margin-top: 16px;
+    }
+
+    .csapatMegtekintes {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .harcArena {
+        padding: 24px 0 32px;
+    }
+
+    .harcKartyak {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 28px;
+        min-height: 0;
+        padding: 16px 0;
+    }
+
+    .harcKartyak .MyCanvas {
+        display: none;
+    }
+
+    .harcBal,
+    .harcJobb {
+        align-self: center;
+        margin-left: 0;
+    }
+
+    .harcCimke {
+        text-align: center;
+        margin-bottom: 8px;
+    }
+
+    .osszehas {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .osszKozep {
+        width: 100%;
+        height: 1px;
+    }
+
+    .osszBal {
+        text-align: left;
+    }
+
+    .osszBal .statFej,
+    .osszBal .mozdulatLista li {
+        flex-direction: row;
+    }
+
+    .osszBal .mertek {
+        justify-content: flex-start;
+    }
+
+    .osszNev {
+        font-size: 20px;
+    }
+
+    .osszFej {
+        padding: 10px 12px;
+        margin-bottom: 12px;
+    }
+
+    .fogadas {
+        margin-top: 24px;
+        padding-top: 16px;
+    }
+
+    .fogadasGomb {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .harcNyertes {
+        padding: 32px 0;
+    }
+
+    .nyertesKartya .kartya {
+        margin: 0 auto;
+    }
+
+    .ujHarcGomb {
+        width: 100%;
+        max-width: 260px;
+        margin: 20px auto 0;
+    }
+
+    .stage {
+        height: auto;
+        min-height: 430px;
+        padding: 24px 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    .ring {
+        width: 220px;
+        height: 308px;
+        transform-style: preserve-3d;
+        animation-duration: 12s;
+    }
+
+    .ring>div {
+        transform: rotateY(calc(var(--i) * (360deg / var(--n)))) translateZ(150px);
+        transition: none;
+        opacity: 0;
+        animation: ringKartya 10s linear infinite;
+        animation-delay: calc(-1 * var(--i) * (10s / var(--n)));
+    }
+
+    .ring>div:only-child {
+        opacity: 1;
+        animation: none;
+    }
+
+    .ring>div:hover {
+        transform: rotateY(calc(var(--i) * (360deg / var(--n)))) translateZ(150px);
+    }
+
+
+    .rolunk-fejlec {
+        padding: 32px 16px 8px;
+        max-width: 100%;
+    }
+
+    .rolunk-fejlec h1 {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    .rolunk-fejlec p {
+        font-size: 15px;
+    }
+
+    .rolunk-csapat {
+        padding: 16px 0 32px;
+    }
+
+    .rolunk {
+        gap: 28px;
+        justify-content: center;
+    }
+
+    .rolunk-tag {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .rolunk-tag img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
+
+    .rolunk-tag h2 {
+        font-size: 20px;
+    }
+
+    .franchiseCim {
+        padding: 32px 0;
+    }
+
+    .franchiseCim h1 {
+        font-size: 30px;
+    }
+
+    .franchiseSzoveg {
+        padding: 0 4px 8px;
+    }
+
+    .franchiseSzoveg h2 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .franchiseSzoveg p {
+        font-size: 15px;
+    }
+
+    .tajiriKep,
+    .fejlesztesKep {
+        width: 180px;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto 16px;
+    }
+
+    .elsoJatekok {
+        overflow: hidden;
+    }
+
+    .elsoJatekok p {
+        font-size: 14px;
+    }
+
+    .modal-dialog {
+        margin: 8px;
+    }
+
+    .modalDoboz .modal-body {
+        padding: 16px;
+    }
+
+    .modalKep {
+        height: 210px;
+        padding: 8px;
+    }
+
+    .modalNev {
+        font-size: 24px;
+        margin: 2px 0 8px;
+        padding-bottom: 8px;
+    }
+
+    .modalLeiras {
+        min-height: 0;
+        margin-bottom: 12px;
+        font-size: 15px;
+    }
+
+    .infoSor {
+        gap: 8px;
+        margin-bottom: 16px;
+    }
+
+    .infoDoboz {
+        padding: 8px 10px;
+    }
+
+    .infoDoboz .ertek {
+        font-size: 14px;
+    }
+
+    .modalGombok {
+        gap: 10px;
+    }
+
+    .harcGomb {
+        width: 100%;
+        align-self: stretch;
+    }
+
+    .csapatGomb {
+        width: 100%;
+    }
+}
+
+@keyframes ringKartya {
+    0% {
+        opacity: 1;
+    }
+
+    5% {
+        opacity: 1;
+    }
+
+    5.1% {
+        opacity: 0;
+    }
+
+    94.9% {
+        opacity: 0;
+    }
+
+    95% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    .hero-fan .kartya2,
+    .hero-fan .kartya3 {
+        display: flex;
+    }
+
+    .hero-fan {
+        height: 220px;
+        transform: scale(0.6);
+    }
+
+    .hero-fan .kartya2 {
+        transform: translateX(-95%) rotate(-10deg);
+    }
+
+    .hero-fan .kartya3 {
+        transform: translateX(-5%) rotate(10deg);
+    }
+
+    .csapat {
+        grid-template-columns: repeat(2, 148px);
+    }
+
+    .csapatHely {
+        width: 148px;
+        height: 207px;
+    }
+
+    .csapatHely .kartya {
+        transform: scale(0.67);
+    }
+
+    .ring>div,
+    .ring>div:hover {
+        transform: rotateY(calc(var(--i) * (360deg / var(--n)))) translateZ(120px);
+    }
+
+    .rolunk-tag img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .modalKep {
+        height: 180px;
+    }
+
+    .canvasSzoveg h3 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 359.98px) {
+    .csapat {
+        grid-template-columns: repeat(2, 132px);
+        gap: 8px;
+    }
+
+    .csapatHely {
+        width: 132px;
+        height: 185px;
+    }
+
+    .csapatHely .kartya {
+        transform: scale(0.6);
+    }
+
+    .ring>div,
+    .ring>div:hover {
+        transform: rotateY(calc(var(--i) * (360deg / var(--n)))) translateZ(100px);
+    }
+
+    .hero-fan {
+        height: 200px;
+        transform: scale(0.54);
+    }
+}
