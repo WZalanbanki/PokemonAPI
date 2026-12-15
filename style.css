@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap");
+
 :root{
     --alap: #151A25;           
     --oldal: #1F2635;         
@@ -165,6 +166,9 @@ footer .jogok{
     text-transform: capitalize;
     white-space: nowrap;
 }
+.franchiseNev{
+    color: #fff !important;
+}
 .kartyaHp{
     font-family: "DM Mono", monospace;
     font-size: 14px;
@@ -251,20 +255,32 @@ footer .jogok{
     position: absolute;
     left: 50%;
 }
+.hero-fan .kartyaBelso{
+    background-color: transparent;
+}
 .hero-fan .kartya1{
     top: 0;
     transform: translateX(-50%);
     z-index: 3;
+    background-image: url(../img/pokemonRuby.jpg);
+    background-size: cover;
+    border: 10px solid var(--sarga);
 }
 .hero-fan .kartya2{
     top: 32px;
     transform: translateX(-105%) rotate(-12deg);
     z-index: 1;
+    background-image: url(../img/pokemonTcg.jpg);
+    background-size: cover;
+    border: 10px solid var(--sarga);
 }
 .hero-fan .kartya3{
     top: 32px;
     transform: translateX(5%) rotate(12deg);
     z-index: 2;
+    background-image: url(../img/pokemonGo.webp);
+    background-size: cover;
+    border: 10px solid var(--sarga);
 }
 @media (max-width: 575px) {
     .hero-fan .kartya2, .hero-fan .kartya3{
@@ -458,7 +474,7 @@ footer .jogok{
 .modalDoboz .modal-body{
     padding: 24px;
 }
-#modalKep{
+.modalKep, #modalKep{
     width: 100%;
     height: 300px;
     padding: 16px;
@@ -466,20 +482,20 @@ footer .jogok{
     border: 3px solid var(--sarga);
     border-radius: 8px;
 }
-#modalSzam{
+.modalSzam, #modalSzam{
     margin: 0;
     font-family: "DM Mono", monospace;
     font-size: 12px;
     color: var(--halk);
 }
-#modalNev{
+.modalNev, #modalNev{
     margin: 4px 0 12px;
     padding-bottom: 12px;
     font-size: 32px;
     text-transform: capitalize;
     border-bottom: 1px solid var(--vonal);
 }
-#modalLeiras{
+.modalLeiras, #modalLeiras{
     min-height: 88px;
     margin-bottom: 16px;
     font-size: 16px;
@@ -519,4 +535,117 @@ footer .jogok{
 }
 .csapatGomb{
     width: 100%;
+}
+.csapatLinkDoboz{
+    display: block;
+    clear: both;
+    margin-top: 24px;
+    text-align: center;
+}
+.csapatMegtekintes{
+    text-align: center;
+}
+
+.franchiseCim{
+    padding: 48px 0;
+    background-color: var(--alap);
+    text-align: center;
+}
+.franchiseCim h1{
+    margin: 0;
+    font-size: 48px;
+}
+
+.franchiseSzoveg p{
+    max-width: 40rem;
+    margin-bottom: 16px;
+    font-size: 18px;
+    color: var(--szoveg2);
+}
+.franchiseSzoveg p:last-child{
+    margin-bottom: 0;
+}
+
+.tajiriKep{
+    width: 400px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 1px solid var(--vonal);
+    border-radius: 25px;
+}
+.fejlesztesKep{
+    width: 340px;
+    max-width: 100%;
+    height: 280px;
+    padding: 16px;
+    object-fit: contain;
+    background-color: var(--emelt);
+    border: 1px solid var(--vonal);
+    border-radius: 12px;
+}
+
+main .elsoJatekok{
+    margin-bottom: 48px;
+    overflow: hidden;
+}
+.elsoJatekok h2{
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+.elsoJatekok p.text-center{
+    margin-bottom: 40px;
+    color: var(--szoveg2);
+}
+
+@media (max-width: 767px) {
+    .franchiseCim h1{
+        font-size: 36px;
+    }
+}
+
+.rolunkOldal{
+    background-color: #c2e0ca;
+    color: #212529;
+    font-family: var(--bs-body-font-family);
+}
+.rolunkOldal h1, .rolunkOldal h2{
+    font-weight: 500;
+    line-height: 1.2;
+}
+.rolunkOldal main section{
+    padding: 30px 0;
+    margin: 20px 0;
+}
+.rolunkOldal p{
+    font-size: 22px;
+}
+.rolunk-fejlec{
+    padding: 60px 50px;
+    background-color: var(--alap);
+    color: #fff;
+}
+.rolunk{
+    background-color: var(--sav);
+}
+.rolunk-csapat{
+    background-color: #fff;
+    padding: 50px 20px;
+}
+.rolunk-tag{
+    text-align: center;
+    padding: 20px;
+}
+.bal-tag{
+    border-right: 1px solid #555;
+}
+.rolunk-tag img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+.rolunk-tag h2{
+    font-size: 26px;
 }
