@@ -1,5 +1,8 @@
 szures
-sajat pokemon keszites
+sajat pokemon keszites(nem készűl el)
 csapat epites
 Csata szimulacio
 Rendezes
+
++ összehasonlítás
++ fogadás
