@@ -1,0 +1,261 @@
+.harcArena {
+    padding: 32px 0 48px;
+    background-color: var(--alap);
+    border-top: 6px solid var(--emelt);
+}
+
+.harcKartyak {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    min-height: 430px;
+}
+
+.harcKartyak .MyCanvas {
+    z-index: 0;
+}
+
+.harcHely {
+    position: relative;
+    z-index: 1;
+    width: 220px;
+    color: var(--halk);
+}
+
+.harcBal {
+    align-self: flex-start;
+}
+
+.harcJobb {
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.harcCimke {
+    margin: 0 0 8px;
+    font-family: "DM Mono", monospace;
+    font-size: 14px;
+    color: var(--halk);
+}
+
+.harcKartyak .kartyaGomb.valasztott {
+    outline: 3px solid var(--akcent);
+    outline-offset: 4px;
+}
+
+.osszehas {
+    display: flex;
+    gap: 24px;
+}
+
+.osszOldal {
+    flex: 1;
+    min-width: 0;
+}
+
+.osszKozep {
+    width: 1px;
+    background-color: var(--vonal);
+}
+
+.osszFej {
+    margin-bottom: 16px;
+    padding: 12px 16px;
+    background-color: var(--emelt);
+    border-radius: 8px;
+}
+
+.osszNev {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.osszTipus {
+    margin: 0;
+    font-size: 14px;
+    color: var(--szoveg2);
+    text-transform: capitalize;
+}
+
+.osszKepesseg {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: var(--szoveg2);
+}
+
+.osszKepesseg b {
+    color: var(--szoveg);
+    text-transform: capitalize;
+}
+
+.osszSor {
+    margin-bottom: 12px;
+}
+
+.statFej {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: var(--szoveg2);
+}
+
+.statErtek {
+    font-family: "DM Mono", monospace;
+    color: var(--szoveg);
+}
+
+.statErtek.jobb {
+    color: var(--akcent);
+}
+
+.mertek {
+    height: 8px;
+    background-color: var(--alap);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.mertekTolt {
+    height: 100%;
+    background-color: var(--halk);
+    border-radius: 4px;
+}
+
+.mertekTolt.jobb {
+    background-color: var(--akcent);
+}
+
+.osszCim {
+    margin: 24px 0 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--halk);
+}
+
+.mozdulatLista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.mozdulatLista li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--vonal);
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+.mozdulatLista span {
+    font-family: "DM Mono", monospace;
+    color: var(--halk);
+}
+
+.osszBal {
+    text-align: right;
+}
+
+.osszBal .statFej,
+.osszBal .mozdulatLista li {
+    flex-direction: row-reverse;
+}
+
+.osszBal .mertek {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.fogadas {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid var(--vonal);
+    text-align: center;
+}
+
+.fogadasSzoveg {
+    margin-bottom: 16px;
+    color: var(--szoveg2);
+}
+
+.tippNev {
+    color: var(--akcent);
+    text-transform: capitalize;
+}
+
+.fogadasGomb {
+    min-width: 200px;
+}
+
+.gomb:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.harcNyertes {
+    padding: 48px 0;
+    background-color: var(--alap);
+}
+
+.nyertesKartya .kartya {
+    animation: felugras 0.6s;
+}
+
+@keyframes felugras {
+    0% {
+        transform: scale(0.3);
+        opacity: 0;
+    }
+    70% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.nyertesSzoveg {
+    margin: 24px 0;
+    font-size: 20px;
+}
+
+.naploDoboz {
+    max-width: 640px;
+    margin: 0 auto 24px;
+    padding: 12px 16px;
+    background-color: var(--sav);
+    border-radius: 8px;
+    text-align: left;
+}
+
+.naploDoboz summary {
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.naploLista {
+    max-height: 240px;
+    margin: 12px 0 0;
+    padding-left: 20px;
+    overflow-y: auto;
+    font-size: 14px;
+    color: var(--szoveg2);
+}
+
+@media (max-width: 575px) {
+    .osszNev {
+        font-size: 18px;
+    }
+
+    .osszehas {
+        gap: 12px;
+    }
+}
+.ujHarcGomb{
+    margin-top: 20px;
+}
